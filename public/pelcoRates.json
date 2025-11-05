@@ -1,0 +1,10 @@
+{
+  "updated": "2025-11-01T00:00:00Z",
+  "source": "https://www.pelco1.org.ph/rates",
+  "rates": {
+    "Residential": 11.23,
+    "Commercial": 10.95,
+    "Industrial": 10.48,
+    "Street Lighting": 12.02
+  }
+}

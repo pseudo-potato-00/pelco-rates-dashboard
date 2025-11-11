@@ -1,12 +1,13 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
+import React from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom"; // if you use routing
+import './App.css'; // if you have styles
 
-export default function App() {
+function App() {
   return (
-    <Router>
-      <Routes>
-        <Route path="/" element={<Home />} />
-      </Routes>
-    </Router>
+    <BrowserRouter>
+      {/* your routes or content */}
+    </BrowserRouter>
   );
 }
+
+export default App;
